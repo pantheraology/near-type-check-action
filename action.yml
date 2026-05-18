@@ -1,0 +1,35 @@
+name: NEAR Type Check
+description: Type-check NEAR JavaScript/TypeScript apps and Rust contracts in GitHub Actions.
+author: PANTHERA
+branding:
+  icon: check-circle
+  color: green
+inputs:
+  path:
+    description: Project directory to check
+    required: false
+    default: .
+  mode:
+    description: auto, js, rust, or both
+    required: false
+    default: auto
+  install:
+    description: Whether to install dependencies when missing
+    required: false
+    default: "false"
+  fail-on:
+    description: fail or never
+    required: false
+    default: fail
+  format:
+    description: markdown or json
+    required: false
+    default: markdown
+outputs:
+  status:
+    description: pass or fail
+  checks:
+    description: JSON summary of checks run
+runs:
+  using: node20
+  main: src/check.js

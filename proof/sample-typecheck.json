@@ -1,0 +1,21 @@
+{
+  "root": "/root/money/near-type-check-action/test/fixtures",
+  "mode": "auto",
+  "detected": {
+    "packageJson": true,
+    "tsconfig": true,
+    "cargoToml": false
+  },
+  "status": "pass",
+  "checks": [
+    {
+      "name": "typescript",
+      "command": "npx --yes -p typescript tsc --noEmit",
+      "ok": true,
+      "status": 0,
+      "durationMs": 14392,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}
